@@ -8,7 +8,7 @@ class TelecomSimulator:
         self.network_status = "OK"
 
     def simulate_call(self):
-        outcome = random.choice(["SUCCESS", "DROP", "NO_SIGNAL"])
+        outcome = random.choice(["SUCCESS", "DROP", "UNKNOWN_X99"])
         log_event(f"Call outcome: {outcome}")
         return outcome
 
