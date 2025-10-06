@@ -13,7 +13,7 @@ class TelecomSimulator:
         return outcome
 
     def simulate_data(self):
-        outcome = random.choice(["DATA_OK", "TIMEOUT", "CONGESTION"])
+        outcome = random.choice(["DATA_OK", "TIMEOUT", "CONGESTION","DB_CONN_ERR"])
         log_event(f"Data transfer outcome: {outcome}")
         return outcome
 
